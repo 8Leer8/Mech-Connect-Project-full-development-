@@ -1,0 +1,88 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 40px;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+}
+
+.message-container {
+  margin-top: 30px;
+  max-width: 600px;
+  width: 100%;
+}
+
+.loading {
+  padding: 20px;
+  background-color: #f0f8ff;
+  border: 2px solid #87ceeb;
+  border-radius: 8px;
+  color: #333;
+}
+
+.error {
+  padding: 20px;
+  background-color: #ffe6e6;
+  border: 2px solid #ff6b6b;
+  border-radius: 8px;
+  color: #d63031;
+}
+
+.success {
+  padding: 20px;
+  background-color: #e6ffe6;
+  border: 2px solid #6bcf7f;
+  border-radius: 8px;
+  color: #2d3436;
+}
+
+.message {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin: 15px 0;
+  padding: 15px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+}
+
+.retry-button,
+.refresh-button {
+  background-color: #61dafb;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s;
+}
+
+.retry-button:hover,
+.refresh-button:hover {
+  background-color: #21a9c7;
+}
+
+.retry-button {
+  background-color: #ff7675;
+}
+
+.retry-button:hover {
+  background-color: #d63031;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #61dafb;
+}
+
+h3 {
+  margin-top: 0;
+}
